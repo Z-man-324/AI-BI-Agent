@@ -1,4 +1,3 @@
-
 # AI-Powered Business Intelligence Agent
 
 An end-to-end business intelligence application that combines
@@ -20,6 +19,21 @@ data-grounded business insights.
 
 The application analyzes the UCI Online Retail dataset,
 containing over 540,000 transaction records.
+
+## Application Demo
+
+### Interactive Sales Dashboard
+
+![Sales Dashboard](docs/screenshots/dashboard.png)
+
+### AI Analytics Assistant
+
+![AI Analytics Assistant](docs/screenshots/ai_assistant.png)
+
+### AI Business Reports
+
+![AI Business Report](docs/screenshots/ai_report.png)
+
 
 ## Key Features
 
