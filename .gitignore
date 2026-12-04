@@ -1,10 +1,20 @@
 
-# Python virtual environment
+# ============================================================
+# AI-Powered Business Intelligence Agent
+# Git Ignore Rules
+# ============================================================
+
+# Python virtual environments
 .venv/
+venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Environment variables and API keys
 .env
@@ -14,12 +24,34 @@ __pycache__/
 # Local databases
 *.duckdb
 *.duckdb.wal
+*.db-wal
 
-# Generated outputs
-reports/
-.streamlit/secrets.toml
+# Raw and processed datasets
+data/*
+!data/.gitkeep
 
-# Editor and system files
+# Local evaluation outputs
+evaluation/*.json
+
+# Generated reports
+reports/*.md
+!reports/README.md
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+requirements-backup.txt
+
+# Editor settings
 .vscode/
+.idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+requirements-lock.txt
